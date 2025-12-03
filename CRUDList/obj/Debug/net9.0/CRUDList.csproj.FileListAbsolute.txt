@@ -1,0 +1,28 @@
+C:\Users\ryan_\OneDrive\Documents\IOT 2025-2027\IOT1001 - Programming\Applied Activity 4\CRUDList\bin\Debug\net9.0\CRUDList.exe
+C:\Users\ryan_\OneDrive\Documents\IOT 2025-2027\IOT1001 - Programming\Applied Activity 4\CRUDList\bin\Debug\net9.0\CRUDList.deps.json
+C:\Users\ryan_\OneDrive\Documents\IOT 2025-2027\IOT1001 - Programming\Applied Activity 4\CRUDList\bin\Debug\net9.0\CRUDList.runtimeconfig.json
+C:\Users\ryan_\OneDrive\Documents\IOT 2025-2027\IOT1001 - Programming\Applied Activity 4\CRUDList\bin\Debug\net9.0\CRUDList.dll
+C:\Users\ryan_\OneDrive\Documents\IOT 2025-2027\IOT1001 - Programming\Applied Activity 4\CRUDList\bin\Debug\net9.0\CRUDList.pdb
+C:\Users\ryan_\OneDrive\Documents\IOT 2025-2027\IOT1001 - Programming\Applied Activity 4\CRUDList\obj\Debug\net9.0\CRUDList.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ryan_\OneDrive\Documents\IOT 2025-2027\IOT1001 - Programming\Applied Activity 4\CRUDList\obj\Debug\net9.0\CRUDList.AssemblyInfoInputs.cache
+C:\Users\ryan_\OneDrive\Documents\IOT 2025-2027\IOT1001 - Programming\Applied Activity 4\CRUDList\obj\Debug\net9.0\CRUDList.AssemblyInfo.cs
+C:\Users\ryan_\OneDrive\Documents\IOT 2025-2027\IOT1001 - Programming\Applied Activity 4\CRUDList\obj\Debug\net9.0\CRUDList.csproj.CoreCompileInputs.cache
+C:\Users\ryan_\OneDrive\Documents\IOT 2025-2027\IOT1001 - Programming\Applied Activity 4\CRUDList\obj\Debug\net9.0\CRUDList.dll
+C:\Users\ryan_\OneDrive\Documents\IOT 2025-2027\IOT1001 - Programming\Applied Activity 4\CRUDList\obj\Debug\net9.0\refint\CRUDList.dll
+C:\Users\ryan_\OneDrive\Documents\IOT 2025-2027\IOT1001 - Programming\Applied Activity 4\CRUDList\obj\Debug\net9.0\CRUDList.pdb
+C:\Users\ryan_\OneDrive\Documents\IOT 2025-2027\IOT1001 - Programming\Applied Activity 4\CRUDList\obj\Debug\net9.0\CRUDList.genruntimeconfig.cache
+C:\Users\ryan_\OneDrive\Documents\IOT 2025-2027\IOT1001 - Programming\Applied Activity 4\CRUDList\obj\Debug\net9.0\ref\CRUDList.dll
+C:\Users\Ryan's PC\OneDrive\Documents\IOT 2025-2027\IOT1001 - Programming\Applied Activity 4\CRUDList\bin\Debug\net9.0\CRUDList.exe
+C:\Users\Ryan's PC\OneDrive\Documents\IOT 2025-2027\IOT1001 - Programming\Applied Activity 4\CRUDList\bin\Debug\net9.0\CRUDList.deps.json
+C:\Users\Ryan's PC\OneDrive\Documents\IOT 2025-2027\IOT1001 - Programming\Applied Activity 4\CRUDList\bin\Debug\net9.0\CRUDList.runtimeconfig.json
+C:\Users\Ryan's PC\OneDrive\Documents\IOT 2025-2027\IOT1001 - Programming\Applied Activity 4\CRUDList\bin\Debug\net9.0\CRUDList.dll
+C:\Users\Ryan's PC\OneDrive\Documents\IOT 2025-2027\IOT1001 - Programming\Applied Activity 4\CRUDList\bin\Debug\net9.0\CRUDList.pdb
+C:\Users\Ryan's PC\OneDrive\Documents\IOT 2025-2027\IOT1001 - Programming\Applied Activity 4\CRUDList\obj\Debug\net9.0\CRUDList.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ryan's PC\OneDrive\Documents\IOT 2025-2027\IOT1001 - Programming\Applied Activity 4\CRUDList\obj\Debug\net9.0\CRUDList.AssemblyInfoInputs.cache
+C:\Users\Ryan's PC\OneDrive\Documents\IOT 2025-2027\IOT1001 - Programming\Applied Activity 4\CRUDList\obj\Debug\net9.0\CRUDList.AssemblyInfo.cs
+C:\Users\Ryan's PC\OneDrive\Documents\IOT 2025-2027\IOT1001 - Programming\Applied Activity 4\CRUDList\obj\Debug\net9.0\CRUDList.csproj.CoreCompileInputs.cache
+C:\Users\Ryan's PC\OneDrive\Documents\IOT 2025-2027\IOT1001 - Programming\Applied Activity 4\CRUDList\obj\Debug\net9.0\CRUDList.dll
+C:\Users\Ryan's PC\OneDrive\Documents\IOT 2025-2027\IOT1001 - Programming\Applied Activity 4\CRUDList\obj\Debug\net9.0\refint\CRUDList.dll
+C:\Users\Ryan's PC\OneDrive\Documents\IOT 2025-2027\IOT1001 - Programming\Applied Activity 4\CRUDList\obj\Debug\net9.0\CRUDList.pdb
+C:\Users\Ryan's PC\OneDrive\Documents\IOT 2025-2027\IOT1001 - Programming\Applied Activity 4\CRUDList\obj\Debug\net9.0\CRUDList.genruntimeconfig.cache
+C:\Users\Ryan's PC\OneDrive\Documents\IOT 2025-2027\IOT1001 - Programming\Applied Activity 4\CRUDList\obj\Debug\net9.0\ref\CRUDList.dll
